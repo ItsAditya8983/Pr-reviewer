@@ -3,12 +3,17 @@ import json
 import sqlite3
 import subprocess
 import re
+#hgjfjf
 
 PASSWORD = 'admin123'
+#again adding something rubbish to test the working
 
 
 def add(a, b):
     return a + b
+#edited the app file to check the output of the code
+
+#edited second time to check the output of the code
 
 
 def get_user(db, name):
