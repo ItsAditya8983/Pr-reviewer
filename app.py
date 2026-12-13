@@ -11,6 +11,8 @@ def add(a, b):
     return a + b
 #edited the app file to check the output of the code
 
+#edited second time to check the output of the code
+
 
 def get_user(db, name):
     cur = db.cursor()
